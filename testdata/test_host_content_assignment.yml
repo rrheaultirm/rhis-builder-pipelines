@@ -1,0 +1,16 @@
+---
+# Test data for host_content_assignment role
+# Usage: ansible-playbook run_role.yml -e role_name=host_content_assignment \
+#        -e vars_path=testdata/test_host_content_assignment.yml \
+#        -e vault_path=<path_to_vault>
+#
+# This test assigns a host to a different lifecycle environment and content view
+# then runs subscription-manager refresh on the host.
+# Verify: check the host in Satellite UI to confirm the assignment changed,
+# and check the host's subscription-manager identity to confirm it refreshed.
+
+satellite_validate_certs: true
+
+target_hostname: "testjboss2.example.ca"
+target_lifecycle_environment: "Development"
+target_content_view: "SOE9_JBoss"

@@ -1,6 +1,6 @@
 ---
 # Assign a host to a lifecycle environment and content view in Satellite,
-# then trigger a package update on the host.
+# then refresh subscription-manager configuration on the host.
 
 - name: "Assign content view and lifecycle environment - {{ target_hostname }}"
   redhat.satellite.host:
